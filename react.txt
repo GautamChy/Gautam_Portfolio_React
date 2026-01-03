@@ -1,0 +1,32 @@
+
+# To run
+npm run dev 
+
+# install vite
+npm create vite@latest
+# write project name
+ex- portfolio
+# click on react
+react
+# click on javascript
+javascript
+
+# ls 
+
+# inside portfolio
+cd portfolio
+
+# import react inside App.js
+
+# install tailwind ( search on google tailwind)
+npm install tailwindcss @tailwindcss/vite
+# inside index.css 
+@import "tailwindcss";
+.....................................
+# to move left side the code
+shift + Tab
+# to move right side the code
+tab
+
+# to import react
+rafce
