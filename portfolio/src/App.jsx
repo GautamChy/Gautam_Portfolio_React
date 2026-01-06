@@ -3,7 +3,7 @@ import React from 'react'
 
 const App = () => {
   return (
-    <div className= 'h-[1900px] text-7xl text-emerald-600' >App</div>
+    <div className= 'h-[1900px] text-7xl text-emerald-600' >Gautam Chaudhary</div>
 
   )
 }
