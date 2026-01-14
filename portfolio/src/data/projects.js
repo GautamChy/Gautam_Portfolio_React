@@ -1,5 +1,5 @@
 export const projects = [
-    {
+    {      /* project01 */
         id:1,
         title:'Enhanced Learning Management System',
         description: ' Full-Stack onine Restaurant management system platform application with real-time',
@@ -11,7 +11,7 @@ export const projects = [
         github: 'https://github.com/GautamChy/Learning_management_system'
 
     },
-    {
+    {    /* project02 */
         id:2,
         title:'Predection for Diabetes',
         description: 'It helps to analyzes patient health to predict the likelihood of diabetes.The project involves data preprocessing.',
@@ -21,7 +21,7 @@ export const projects = [
         demoUrl: ' ',
         github: ' ',
     },
-    {
+    {   /* project03 */
         id: 3,
         title: 'Duplicate Question Detection',
         description: 'It is a machine learning NLP project that identifies whether two question have the same meaning by analyzing text similarity using features extraction',
@@ -29,9 +29,9 @@ export const projects = [
         category: 'NLP',
         tecnologies: ['Python','NLTK', ' Pandas', 'Numpy'],
         demoUrl: ' ',
-        github: 'https://github.com/GautamChy/Restaurant_Management_System',
+        github: ' ',
     },
-    {
+    {   /* project04 */
         id:4,
         title:' Olympics Data Analysis ',
         description: '',
@@ -41,7 +41,7 @@ export const projects = [
         demoUrl: ' ',
         github: ' ',
     },
-    {
+    {  /* project05 */
         id:5,
         title:' AI content Generator',
         description: 'Building a complete Data Science project: From data collection to deploymen,Data cleaning, visualization, feature engineering, and modeling, Model evaluation and selection',
@@ -51,7 +51,7 @@ export const projects = [
         demoUrl: ' ',
         github: ' ',
     },
-    {
+    {   /* project06 */
         id:5,
         title:' Task Automation',
         decription:'An Autonomous AI system where agents plan,reason , and execute tasks independently to achieve user-defined goals.',
